@@ -6,4 +6,4 @@
 
 ## 技术框架
 * [Spring cloud](https://github.com/uchoice/wiki/wiki/Spring-Cloud)
-   - [服务注册](https://github.com/uchoice/wiki/wiki/Spring-Cloud-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C)
+   - [服务注册 Eureka](https://github.com/uchoice/wiki/wiki/Spring-Cloud-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C)
